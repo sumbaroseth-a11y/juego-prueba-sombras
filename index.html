@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tres Juegos Mortales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Creepster&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <main id="contenedor">
+    <!-- Lienzo donde se dibujan los tres juegos -->
+    <canvas id="lienzo" width="960" height="600"></canvas>
+
+    <!-- Panel de historia, reglas y resultados (se muestra encima del lienzo) -->
+    <section id="panel" class="visible">
+      <h1 id="pTitulo"></h1>
+      <p id="pTexto"></p>
+      <button id="pBoton">Comenzar</button>
+    </section>
+
+    <button id="mudo" title="Sonido (tecla M)">🔊</button>
+  </main>
+  <script src="animacion.js"></script>
+</body>
+</html>
